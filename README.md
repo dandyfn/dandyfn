@@ -2,7 +2,6 @@
      GitHub Profile README — Dandy Al-Farisi Natanegara
      Tema mengikuti website pribadi (dandyfn.onrender.com):
      dark navy/ungu + gradasi cyan → violet → magenta
-     Ganti semua "dandyfn" dengan username GitHub kamu (Ctrl+H)
      ============================================================ -->
 
 <!-- ===== HEADER ===== -->
@@ -93,17 +92,19 @@ Saya mahasiswa **Fakultas Ilmu Komputer, Universitas Brawijaya**, yang aktif men
 
 ## 📊 GitHub Stats
 
+<!-- Gambar di bawah dibuat otomatis setiap hari oleh GitHub Actions
+     (.github/workflows/statistik.yml), jadi tidak bergantung server luar. -->
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dandyfn&show_icons=true&hide_border=true&bg_color=0B0820&title_color=C084FC&icon_color=22D3EE&text_color=CBD5E1&ring_color=D946EF" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dandyfn&layout=compact&hide_border=true&bg_color=0B0820&title_color=C084FC&text_color=CBD5E1" />
+  <img height="170" src="assets/stats/stats.svg" alt="GitHub Stats" />
+  <img height="170" src="assets/stats/langs.svg" alt="Most Used Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=dandyfn&hide_border=true&background=0B0820&ring=22D3EE&fire=D946EF&currStreakNum=FFFFFF&currStreakLabel=22D3EE&sideNums=FFFFFF&sideLabels=C084FC&dates=94A3B8&stroke=1E1B4B" />
+  <img src="assets/stats/streak.svg" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=dandyfn&bg_color=0B0820&color=C084FC&line=22D3EE&point=E879F9&area=true&area_color=8B5CF6&hide_border=true" />
+  <img width="95%" src="assets/stats/activity.svg" alt="Contribution Graph" />
 </p>
 
 ---
