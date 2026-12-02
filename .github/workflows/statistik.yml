@@ -1,0 +1,39 @@
+# Membuat ulang gambar statistik di assets/stats setiap hari,
+# supaya README tidak bergantung pada server luar yang bisa mati.
+name: Perbarui statistik profil
+
+on:
+  schedule:
+    - cron: "17 0 * * *"      # setiap hari pukul 07.17 WIB
+  workflow_dispatch:           # bisa dijalankan manual dari tab Actions
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/statistik.yml"
+
+permissions:
+  contents: write              # izin menyimpan (commit) gambar ke repo
+
+jobs:
+  statistik:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Buat gambar statistik
+        run: python scripts/buat_statistik.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Simpan ke repo jika ada perubahan
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats
+          git diff --staged --quiet || (git commit -m "chore: perbarui statistik profil" && git push)
